@@ -27,9 +27,9 @@ export type Article = {
 };
 
 const REF = {
-  bunka: { label: '埋蔵文化財関係統計資料（古墳・横穴墓の数）', publisher: '文化庁', url: 'https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/h29_03_maizotokei.pdf' },
+  bunka: { label: '埋蔵文化財関係統計資料 令和3年度の参考資料（古墳・横穴墓の数）', publisher: '文化庁', url: 'https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/93717701_02.pdf' },
   sakaiNintoku: { label: '仁徳天皇陵古墳（大山古墳）', publisher: '堺市', url: 'https://www.city.sakai.lg.jp/kanko/rekishi/dkofun/database/nintokutenno.html' },
-  sakai3: { label: '三次元表示による三大墳墓の比較', publisher: '堺市', url: 'https://www.city.sakai.lg.jp/kanko/rekishi/dkofun/3dhikaku/funbohikaku.html' },
+  sakai3: { label: '世界三大墳墓の大きさ比較', publisher: '堺市', url: 'https://www.city.sakai.lg.jp/kanko/rekishi/sei/kohun_siru/kohun_gaiyo/omonakofun.html' },
   kunaicho: { label: '陵墓について', publisher: '宮内庁', url: 'https://www.kunaicho.go.jp/about/shisetsu/others/ryobo.html' },
   mozu: { label: '百舌鳥・古市古墳群（世界文化遺産）', publisher: '百舌鳥・古市古墳群世界文化遺産', url: 'https://www.mozu-furuichi.jp/' },
   nagano: { label: '古墳と石室の解説', publisher: '長野県埋蔵文化財センター', url: 'https://www.naganomaibun.or.jp/' },
@@ -111,10 +111,10 @@ export const articles: Article[] = [
 |---|---|
 | 全国の古墳・横穴墓 | 約16万基（令和3年度の調査で159,953基。うち現存138,474基、消滅18,227基） |
 | 最も多い都道府県 | 兵庫県（約1万9千基） |
-| 二番目に多い都道府県 | 鳥取県（約1万3千基） |
+| 二番目に多い都道府県 | 鳥取県（約1万3500基） |
 | 三番目に多い都道府県 | 京都府 |
 
-⚠️ この数は調査の年によって変わります。新たな発見で増えることも、消滅の確認で減ることもあるため、上の数値は調査年とあわせて見てください。文化庁の統計でも、令和三年度の調査では現存数が約十六万基とされ、年度ごとに増減があります。
+⚠️ この数は調査の年によって変わります。新たな発見で増えることも、消滅の確認で減ることもあるため、上の数値は調査年とあわせて見てください。文化庁の令和三年度の統計では、消滅したものを含む総数が約十六万基、現存数が約十四万基です。
 
 ## なぜ各地に広がったか
 
@@ -122,7 +122,7 @@ export const articles: Article[] = [
 
 朝鮮半島を通じて鉄器や技術がもたらされ、それを得る経路をめぐって各地の有力者が大和の王権と結びつきました。王権への臣従や同盟を示すしるしとして、列島に共通する形式の古墳が各地に築かれていったと考えられています。古墳の形がもつ序列については [墳形と社会の秩序](/kofun-guide/shapes/) で扱います。
 `,
-    updatedAt: '2026-07-24',
+    updatedAt: '2026-12-24',
     references: [REF.bunka, REF.sakaiFukiishi, REF.sakaiHaniwa, REF.isanKofun],
   },
 
@@ -319,7 +319,7 @@ export const articles: Article[] = [
 
 この違いは、何を権威の象徴としたかという、それぞれの社会の考え方の違いを映していると見ることもできます。仁徳天皇陵古墳そのものの呼び名や被葬者については [百舌鳥・古市古墳群と仁徳天皇陵古墳](/kofun-guide/nintoku/) で扱っています。
 `,
-    updatedAt: '2026-07-10',
+    updatedAt: '2026-12-24',
     references: [REF.sakai3, REF.sakaiNintoku],
   },
 
