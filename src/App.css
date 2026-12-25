@@ -351,7 +351,7 @@
 }
 .site-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 12px; }
 .site-footer-links a { color: #f0e6e0; }
-.site-footer-note { color: #c4ab9e; font-size: 0.76rem; max-width: 600px; margin: 0 auto; line-height: 1.7; }
+.site-footer-note { color: #cab4a8; font-size: 0.76rem; max-width: 600px; margin: 0 auto; line-height: 1.7; }
 
 /* ===== レスポンシブ ===== */
 @media (max-width: 720px) {
