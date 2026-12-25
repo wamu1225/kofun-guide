@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://study-apps.com/kofun-guide/sitemap.xml
